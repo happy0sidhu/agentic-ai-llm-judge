@@ -1,0 +1,14 @@
+[
+  {
+    "query": "what is 12*8",
+    "expected_tool": "calculator"
+  },
+  {
+    "query": "weather in london",
+    "expected_tool": "weather"
+  },
+  {
+    "query": "what is langfuse",
+    "expected_tool": "knowledge_base"
+  }
+]

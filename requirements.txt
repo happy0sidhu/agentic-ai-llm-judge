@@ -1,0 +1,6 @@
+langfuse
+google-genai
+python-dotenv
+pydantic
+pandas
+numpy
